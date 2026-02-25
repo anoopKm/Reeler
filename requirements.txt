@@ -1,0 +1,7 @@
+instaloader
+google-genai
+edge-tts
+moviepy
+requests
+Pillow
+pyyaml

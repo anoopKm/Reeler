@@ -1,0 +1,53 @@
+# ─────────────────────────────────────────────────────────
+# Reeler — Configuration
+# ─────────────────────────────────────────────────────────
+
+# Your content niche and audience
+niche: "entertainment and productivity and self-improvement"
+target_audience: "young aged 20-35"
+content_style: "funny, edgy, motivational, punchy, high-energy"
+
+# ─────────────────────────────────────────────────────────
+# API Keys (both are FREE)
+# ─────────────────────────────────────────────────────────
+# Gemini: https://aistudio.google.com/apikey
+gemini_api_key: "sample key"
+gemini_model: "gemini-2.5-flash"
+
+# Image generation model (used with --ai-character)
+# Options: gemini-2.0-flash-exp-image-generation, gemini-2.5-flash-image
+image_model: "gemini-2.5-flash-image"
+
+# Pexels: https://www.pexels.com/api/
+pexels_api_key: "pexels key"
+
+# ─────────────────────────────────────────────────────────
+# Trend Sources (hashtags/accounts to monitor)
+# ─────────────────────────────────────────────────────────
+trend_sources:
+  hashtags:
+    - "productivity"
+    - "motivation"
+    - "selfimprovement"
+  accounts: []   # optional: ["someaccount", "anotheraccount"]
+
+# ─────────────────────────────────────────────────────────
+# Voice Settings
+# ─────────────────────────────────────────────────────────
+# Popular voices:
+#   Male:   en-US-ChristopherNeural, en-US-GuyNeural, en-GB-RyanNeural
+#   Female: en-US-JennyNeural, en-US-AriaNeural, en-GB-SoniaNeural
+tts_voice: "en-US-ChristopherNeural"
+tts_rate: "+10%"
+
+# ─────────────────────────────────────────────────────────
+# Video Settings
+# ─────────────────────────────────────────────────────────
+video_duration: 30          # target duration in seconds (15-60)
+resolution: [1080, 1920]    # width x height (9:16 for reels)
+fps: 30
+
+# ─────────────────────────────────────────────────────────
+# Output
+# ─────────────────────────────────────────────────────────
+output_dir: "output"
